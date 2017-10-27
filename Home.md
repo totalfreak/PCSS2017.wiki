@@ -1,6 +1,6 @@
-#"Sort of monopoly"
+# "Sort of monopoly"
 
-##Collaborators
+## Collaborators
 - Rasmus Isager Kruuse: rkruus16@student.aau.dk
 - Marcus Alexander Skytt: mask16@student.aau.dk
 - Daniel Glenn Kartin: dkarti16@student.aau.dk
