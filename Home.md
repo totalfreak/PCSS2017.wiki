@@ -1,1 +1,1 @@
-# "Monopoly"
+# "Sort of monopoly"
