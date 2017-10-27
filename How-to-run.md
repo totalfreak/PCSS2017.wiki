@@ -1,4 +1,3 @@
-## How to run (on non-windows machines)
 1. Open a terminal
 
 2. Change into the desired directory on your machine:
